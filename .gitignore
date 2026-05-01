@@ -1,0 +1,115 @@
+# ─────────────────────────────────────────
+# Project-specific
+# ─────────────────────────────────────────
+
+# Model weights (large binary files)
+weights/*.onnx
+
+# FAISS index files
+*.index
+faiss_names.pkl
+
+# Face image databases (privacy)
+faces/*
+!faces/.gitkeep
+test_faces/*
+!test_faces/.gitkeep
+
+# Datasets (too large for git)
+lfw_dataset/
+chokepoint/
+lfw.tgz
+lfwpeople.zip
+P1E.tar.xz
+P1L.tar.xz
+P2E.tar.xz
+P2L.tar.xz
+P2E.tar.xz
+P2L.tar.xz
+groundtruth.tar.xz
+cuda-keyring*.deb
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Output videos
+output_video.mp4
+855564-hd_1920_1080_24fps.mp4
+
+# Database files
+*.db
+face_database.db
+
+# Compressed archives
+*.tgz
+*.tar.xz
+*.zip
+*.gz
+
+# Kaggle credentials
+kaggle.json
+*.json.bak
+
+# Zone Identifier files (Windows artifacts)
+*:Zone.Identifier
+
+# Clustering results
+clustering_results/
+processed_visits/
+visit-cluster.json
+
+# Image cache
+image_cache/
+
+# API config (may contain keys)
+api_config.txt
+
+# ─────────────────────────────────────────
+# Python
+# ─────────────────────────────────────────
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# ─────────────────────────────────────────
+# Testing & coverage
+# ─────────────────────────────────────────
+
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# ─────────────────────────────────────────
+# Editors & OS
+# ─────────────────────────────────────────
+
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ─────────────────────────────────────────
+# Logs
+# ─────────────────────────────────────────
+
+*.log
+logs/
